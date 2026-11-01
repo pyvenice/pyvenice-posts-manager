@@ -1,6 +1,6 @@
 ---
 title: "LLM su vLLm/GKE le cose che si sono rotte e nessuno ti dice"
-date: 2026-11-19
+date: 2026-11-01
 images:
   - https://drive.google.com/file/d/1KCqyg4FIJYOHh-L3ylyIwKwQl3mKz6mY/view
 url: https://www.meetup.com/it-it/pyvenice/events/312919642/
@@ -33,12 +33,12 @@ Python Italia
 In collaborazione con #GDGVicenza, ci spostiamo a #Vicenza.
 
 🕖 Ci troviamo giovedì 19 novembre alle ore 19:00
-📍 Ospitati dal GDG Vicenza al Elevator Innovation Hub.
+📍 Ospitati al Elevator Innovation Hub.
 🔴 Saremo in #streaming su YouTube
 
-🗣 Mattia Carolo ci racconterà come fare girare un #LLM su vLLM/GKE: le cose che si sono rotte nessuno ti dice.
+🗣 Mattia Carolo ci racconterà come fare girare un #LLM su vLLM/GKE.
 
-E dopo, per chi vuole, resteremo in zona per ( 🍸 | 🍺 ) e ( 🍕 | 🍔 ) e #networking ad oltranza ‼️
+E poi resteremo in zona per (🍸|🍺) e (🍕|🍔) e #networking ad oltranza ‼️
 
 Info e prenotazioni 👇
 {url}
@@ -53,7 +53,7 @@ Info e prenotazioni 👇
 In collaborazione con #GDGVicenza!
 
 🕖 Ci troviamo giovedì 19 novembre, ore 19:00
-📍 Ospitati dal GDG Vicenza al Elevator Innovation Hub di Vicenza.
+📍 Ospitati dal GDG Vicenza al Elevator Innovation Hub.
 🔴 Saremo in #streaming su YouTube
 
 Info e prenotazioni 👇
