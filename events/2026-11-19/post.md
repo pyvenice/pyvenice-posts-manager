@@ -29,7 +29,7 @@ Python Italia {tags}
 
 # medium
 
-Un paio settimane fa si è tenuto il #8 evento di #PyVenice 🚀🚀🚀, grazie all'organizzazione di GDG Vicenza, 
+Un paio settimane fa si è tenuto #PyVenice #8 🚀🚀🚀, grazie all'organizzazione di GDG Vicenza, 
 
 Tante domande, tanto interesse sia per #developer che per #business
 E chiuso lo #streaming, si è andati di ( 🍸 | 🍺 ) e ( 🍕 | 🍔 ) e #networking ‼️
@@ -37,7 +37,7 @@ E chiuso lo #streaming, si è andati di ( 🍸 | 🍺 ) e ( 🍕 | 🍔 ) e #net
 🎦 se vuoi, puoi rivedere il #talk
 {url}
 
-Grazie a tutti per aver reso possibile questa serata!!!
+Grazie a tutti hanno partecipato!!!
 
 Ci vediamo giovedì 18 febbraio 2027 per il prossimo #PyVenice!!!
 
