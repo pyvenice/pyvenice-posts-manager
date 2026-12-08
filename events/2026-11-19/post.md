@@ -1,5 +1,5 @@
 ---
-date: 2026-12-05
+date: 2026-12-08
 images:
   - https://drive.google.com/file/d/1EZ7uuUzWPhsca_UiWyp_XZln8rpPlWCl/view
   - https://drive.google.com/file/d/17L6xKuAjRenhMi4MBVsPthmFvr03lN4r/view
